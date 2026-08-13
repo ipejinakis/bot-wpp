@@ -1,0 +1,11 @@
+# Versiones minimas, no exactas: asi pip resuelve wheels precompiladas para tu
+# version de Python. Con pins exactos en Python 3.14 pydantic-core intenta
+# compilarse desde Rust y falla.
+fastapi>=0.115.6
+uvicorn[standard]>=0.34.0
+httpx>=0.28.1
+pydantic>=2.12.0
+pydantic-settings>=2.7.0
+gspread>=6.1.4
+google-auth>=2.37.0
+python-dotenv>=1.0.1
